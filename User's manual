@@ -1,0 +1,19 @@
+Welcome!
+
+This website is an e-commerce page for a furniture store. It is meant for anyone interested in shopping and purchasing furniture.
+
+You can create an account, which you will need to be logged in. Of course, being login opens up access for logout, but it also allows access to the checkout, account, and orders pages.
+
+You can browse products from the main webpage which can be accessed at any time by clicking the logo. Also, the shop is a good way to sort by categories to view products. Adding products can be done at the main page via featured products and the shop. Removing products can happen in the cart. 
+
+Checkout needs the user to be logged in, it will request address, card number, cvv, and expiry. 
+
+Placing an order allows for something to appear in the order history, which will provide comprehensive data on the order.
+
+Errors are most common during the forms:
+At create account, minimum characters are needed for password, passwords need to match, and email is required. 
+At login, email is required and password needs to match. 
+At contact, email is required and minimum message is needed. 
+At account, password validation will require current and consistent new passwords. Also, updating the address cannot be left with an empty input. 
+At checkout, expiry needs to have the right format and cvv needs to be 3/4 numbers.
+

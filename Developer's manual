@@ -1,0 +1,48 @@
+Project overview: 
+
+1. Tech stack: PHP, CSS, HTML5, JavaScript, MySQL
+2. Folder structure:
+/backend is mostly php, has require function and template design
+    auth.php: auth helpers for session
+    db.php: db connection file
+    footer.php: footer template file
+    header.php: header template file
+    protectforlogin.php: requires auth.php
+/frontend is mostly php+html5; the main bulk of the pages
+    about.php: about page
+    accountpage.php: account info
+    cart.php: cart code
+    checkoutscreen.php: checkout and placing order
+    contact.php: contact form
+    index.php: main page
+    login.php: login page
+    logout.php: login redirect
+    orders.php: order history
+    shopscreen.php: store page
+    signuploginalt.php: account creation
+/css is three files; base and responsive
+    forbig.css: css for big screens
+    forsmall.css: css for small screens
+    styles.css: base css
+/images are furniture and two heros for responsive css
+    /furniture: products
+    heroforbig.jpg: hero for big screens
+    heroforsmall.jpg: hero for small screens
+/js is mostly client-side validation
+    cart.js: update cart
+    validation.js: client-side validation
+/sql has schema for database
+    schema.sql: furniture_store database   
+        CREATE users, products, cart_items, orders, order_items, 
+        INSERT INTO products
+        Foreign keys to link tables, some fields are retreived as needed
+3. Authentication: require login; is_logged_in verification or redirect in case of not being logged in, for logout, account, orders, checkout pages.
+4. Cart and checkout are cookie sessions that update as you go.
+5. Client-side validation using validation.js, functions are included and used with include status in each page that requires it. Server-side validation on each page that requires it.
+6. Run locally using XAMPP. Follow:
+    - Install XAMPP
+    - Place the project in htdocs in xampp
+    - Import the database.sql file into phpMyAdmin (http://localhost/phpmyadmin/)
+    - Start Apache and MySQL
+    - Visit http://localhost/final_project/frontend/index.php
+

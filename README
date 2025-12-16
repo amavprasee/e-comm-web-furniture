@@ -1,0 +1,26 @@
+This project is a very basic e-commerce website about a furniture store. I made this because I wanted to make a simple project with the limited time I had, and also because it was of personal interest. It has account creation, login-restricted features, MySQL to carry out data storage and retrieval, a cart, checkout features, error validation at all stages, responsive design, template layout, and other features that round it out to a fairly consistent website.
+
+Tech stack: PHP, JavaScript, HTML5, CSS, MySQL using XAMPP environment
+
+Features: 
+1. User authentication
+2. Error validation
+3. Header/footer template
+4. CSS responsive design for screens
+5. Shopping cart w/ checkout
+6. Order history
+7. Displaying featured products
+
+Steps to get it working:
+1. Install XAMPP
+2. Place the project in htdocs in xampp
+3. Import the database.sql file into phpMyAdmin (http://localhost/phpmyadmin/)
+4. Start Apache and MySQL
+5. Visit http://localhost/final_project/frontend/index.php
+
+/backend is mostly php, has require function and template design
+/frontend is mostly php+html5; the main bulk of the pages
+/css is three files; base and responsive
+/images are furniture and two heros for responsive css
+/js is mostly client-side validation
+/sql has schema for database

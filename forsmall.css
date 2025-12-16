@@ -1,0 +1,64 @@
+/* layout for smaller screen */
+
+/* tighter look */
+.hero {
+    background-image: url('../images/heroforsmall.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(0, 0, 0, 0.40);
+    background-blend-mode: multiply;
+    padding: 3rem 1.5rem;
+    text-align: center;
+}
+
+.hero-text {
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* single column */
+.product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding: 1rem 0;
+}
+
+/* single column */
+.category-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+/* wrapping for small screen */
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.main-nav a {
+    font-size: 0.9rem;
+}
+
+.product-table {
+    width: 100%;
+    display: block;
+    overflow-x: auto;
+}
+
+/* products on mobile */
+.product-card {
+    padding: 1rem;
+    margin: 0 auto;
+}
+
+/* modified footer */
+.site-footer {
+    text-align: center;
+    padding: 1.25rem;
+    font-size: 0.85rem;
+}
